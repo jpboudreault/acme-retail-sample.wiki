@@ -20,7 +20,10 @@ I decided to leave some sections of the app unsecured by design to always displa
 do require to be logged in.
 
 ## Setup and configuration
-Please read the README.md
+Please follow instructions detailed in README.md
 
 ## Screenshots
-TODO
+![Home Screen](http://i.imgur.com/CpYG5LJ.png)
+![Company Integration](http://i.imgur.com/eQTjqIb.png)
+![Product Sales](http://i.imgur.com/IkXVcJQ.png)
+![Premium Subscribers Only!](http://i.imgur.com/CpYG5LJ.png)
