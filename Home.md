@@ -25,5 +25,5 @@ Please follow instructions detailed in README.md
 ## Screenshots
 ![Home Screen](http://i.imgur.com/CpYG5LJ.png)
 ![Company Integration](http://i.imgur.com/eQTjqIb.png)
-![Product Sales](http://i.imgur.com/IkXVcJQ.png)
-![Premium Subscribers Only!](http://i.imgur.com/CpYG5LJ.png)
+![Product Sales](http://i.imgur.com/zWAobco.png)
+![Premium Subscribers Only!](http://i.imgur.com/IkXVcJQ.png)
